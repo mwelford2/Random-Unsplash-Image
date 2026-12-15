@@ -32,3 +32,5 @@ Thats it! to run it just run
 python unsplash_random_image.py
 ```
 with the venv still activated and follow the instructions!
+
+> **Note:** Currently, only the 'topics' and 'collections' parameters are fully supported. Support for the other parameters should be coming soon.
