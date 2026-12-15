@@ -37,4 +37,4 @@ python unsplash_random_image.py
 ```
 with the venv still activated and follow the instructions!
 
-> **Note:** Currently, only the 'topics' and 'collections' parameters are fully supported. Support for the other parameters should be coming soon.
+> **Note:** The UNSPLASH_ACCESS_KEY environment variable must be set every time a new terminal instance is created. To remedy this, you can either alter your ~/.zshrc (or equivalent) to set this variable on every new terminal session, or hardcode the access key into the python file (by replacing `os.environ[UNSPLASH_ACCESS_KEY]` with your key), though the latter is not recommended. These are certainly not the *only* solutions just some ideas.
