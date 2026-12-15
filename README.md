@@ -16,6 +16,10 @@ To use this project, first clone the repo:
 ```bash
 git clone https://github.com/mwelford2/Random-Unsplash-Image.git
 ```
+After that, make sure your Unsplash API key (free to make, with rate limits) is set as an environment variable:
+```bash
+export UNSPLASH_ACCESS_KEY=<ENTER YOUR UNSPLASH ACCESS KEY HERE>
+```
 Then, a python virtual environment must be created within the project directory:
 ```bash
 cd Random-Unsplash-Image/

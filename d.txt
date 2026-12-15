@@ -1,0 +1,4 @@
+Author: Emmanuel Black
+Location: None
+Camera: None, None exposure, fNone aperture, None iso
+        
